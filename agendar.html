@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Agenda tu cita | Meraki Tattoo</title>
+  <link rel="stylesheet" href="agendar.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+ <div class="container">
+    <div class="logo">
+      <img src="img/logo.png" alt="Meraki Tattoo Logo">
+    </div>
+
+    <h2 class="title">AGENDA TU CITA</h2>
+
+    <form class="form" action="#" method="POST">
+      <div class="left">
+        <label>Nombre</label>
+        <input type="text" name="nombre" required>
+
+        <label>Número de Tel.</label>
+        <input type="tel" name="telefono" required>
+
+        <label>Servicio</label>
+        <select name="servicio" required>
+          <option value="">Selecciona un servicio</option>
+          <option value="tatuaje">Tatuaje</option>
+          <option value="diseño-personalizado">Diseño personalizado</option>
+          <option value="retoque">Retoque</option>
+        </select>
+
+        <p class="confidencial">La información proporcionada en este sitio es totalmente confidencial.</p>
+      </div>
+
+      <div class="right">
+        <label>Selecciona una fecha</label>
+        <input type="date" name="fecha" required>
+
+        <label>Selecciona una hora</label>
+        <input type="time" name="hora" required>
+
+        <button type="submit" class="btn">AGENDAR</button>
+      </div>
+    </form>
+
+  <div class="redes-sociales">
+    <a href="https://www.facebook.com/" target="_blank">
+      <img src="img/fb.png" alt="Facebook">
+    </a>
+    <a href="https://www.instagram.com/meraki.itattoo?igsh=bHdxdjBscnphNXgw&utm_source=qr" target="_blank">
+      <img src="img/ig.png" alt="Instagram">
+    </a>
+    <a href="https://www.tiktok.com/" target="_blank">
+      <img src="img/tt.png" alt="TikTok">
+    </a>
+  </div>
+
+  <footer class="footer">
+    <p>© 2025 MERAKI TATTOO. TODOS LOS DERECHOS RESERVADOS.</p>
+  </footer>
+
+
+</body>
+</html>
